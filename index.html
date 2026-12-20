@@ -55,7 +55,7 @@ number.</p>
 </ul>
 
 <h3>1.2 Information Collected Automatically</h3>
-<p>The App itself contains no analytics or crash-reporting SDK and runs no server. The advertising SDKs listed in
+<p>We add no analytics or crash-reporting SDK of our own and run no server. The myTarget and Yandex networks listed in section 3 include their own measurement SDKs (VK myTracker and Yandex AppMetrica); myTracker may also read Google Play install-referrer information. The advertising SDKs listed in
 section 3 may collect the following, for advertising, ad measurement (analytics), and fraud prevention, and only as
 far as the consent you gave in the consent form (section 4) allows:</p>
 <ul>
@@ -66,6 +66,7 @@ far as the consent you gave in the consent form (section 4) allows:</p>
       location from your IP address. The App has no location permission and never uses precise location.</li>
   <li><strong>Ad interactions and diagnostics:</strong> ad impressions, clicks, and the advertising SDKs' own
       performance data.</li>
+  <li><strong>Installed apps:</strong> which apps are installed on your device (some ad networks in the app can see the apps that appear in your launcher).</li>
   <li><strong>Identifiers and purchase activity:</strong> a user or installation ID, in-app purchase activity, and
       (for some advertising partners) app usage times.</li>
 </ul>
@@ -90,7 +91,7 @@ local flag on your device saying that the purchase is active, and it asks the st
 <h3>3.2 Advertising Mediation (Appodeal)</h3>
 <p>Banner, interstitial, native and rewarded advertisements are served through <strong>Appodeal</strong>, an ad
 mediation service that picks each advertisement from the advertising partners below.</p>
-<p>Advertising partners (each partner's own privacy policy applies to the data it processes): Appodeal; Google AdMob; Amazon Publisher Services; AppLovin; BIGO Ads; Digital Turbine (DT Exchange); InMobi; ironSource (Unity); Meta Audience Network; Mintegral; myTarget; Unity Ads; Liftoff (Vungle); Yandex Ads.</p>
+<p>Advertising partners (each partner's own privacy policy applies to the data it processes): <a href="https://appodeal.com/privacy-policy/">Appodeal</a>; <a href="https://policies.google.com/privacy">Google AdMob</a>; <a href="https://aps.amazon.com/aps/privacy-policy/">Amazon Publisher Services</a>; <a href="https://legal.applovin.com/privacy/">AppLovin</a>; <a href="https://www.bigossp.com/agreement/privacyPolicy">BIGO Ads</a>; <a href="https://www.digitalturbine.com/privacy-policy/">Digital Turbine (DT Exchange)</a>; <a href="https://advertising.inmobi.com/privacy-policy">InMobi</a>; <a href="https://unity.com/legal/privacy-policy">ironSource (Unity)</a>; <a href="https://www.facebook.com/privacy/policy/">Meta Audience Network</a>; <a href="https://www.mintegral.com/en/privacy">Mintegral</a>; <a href="https://help.mail.ru/legal/terms/adsvk/privacy/">myTarget</a>; <a href="https://unity.com/legal/privacy-policy">Unity Ads</a>; <a href="https://liftoff.ai/privacy-policy/">Liftoff (Vungle)</a>; <a href="https://yandex.com/legal/confidential/en/">Yandex Ads</a>.</p>
 <p>More information: <a href="https://appodeal.com/privacy-policy/">Appodeal privacy policy</a>.</p>
 
 <h3>3.3 Samsung Galaxy Store Version</h3>
@@ -117,7 +118,7 @@ settings.</p>
   <li><strong>Advertising ID:</strong> as described in section 4.</li>
   <li><strong>Vibration:</strong> used only for the optional key-press vibration, which you can turn off in
       Options.</li>
-  <li><strong>Wake lock:</strong> used by the advertising SDK's background scheduler.</li>
+  <li><strong>Wake lock:</strong> used by the advertising SDKs' background schedulers.</li>
   <li><strong>Ad services (Android Privacy Sandbox):</strong> lets the advertising SDKs use the device's on-device
       advertising APIs (Topics, attribution); you can control these in your device's privacy settings.</li>
   <li><strong>Store billing</strong> (Google Play or Samsung, depending on the version): used for the Remove Ads
